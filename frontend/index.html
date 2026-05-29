@@ -4,10 +4,37 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <title>FraudGuard | Enterprise Fraud Detection Platform</title>
+    <meta name="description" content="Futuristic SaaS platform for real-time transaction monitoring, cyber security risk evaluation, and machine learning online payment fraud detection using advanced decision architectures." />
+    
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Anti-Flash Script -->
+    <script>
+      (function() {
+        try {
+          var savedTheme = localStorage.getItem('app-theme');
+          var systemSync = localStorage.getItem('theme-system-sync') === 'true';
+          
+          if (systemSync) {
+            var isSystemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.className = isSystemDark ? 'theme-dark' : 'theme-light';
+          } else if (savedTheme === 'theme-dark' || savedTheme === 'theme-light') {
+            document.documentElement.className = savedTheme;
+          } else {
+            // Default to theme-dark
+            document.documentElement.className = 'theme-dark';
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+
